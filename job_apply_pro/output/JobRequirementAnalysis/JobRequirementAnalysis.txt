@@ -1,0 +1,86 @@
+Here's a detailed breakdown of the job requirement based on the provided information:
+
+### Key Responsibilities:
+1. **Application Development (Full Stack)**
+   - Design and develop end-to-end applications incorporating AI capabilities for web, mobile, and edge environments.
+   - Build scalable and responsive front-end applications using frameworks such as React and Angular.
+   - Develop backend services with a focus on security and performance using Node.js, Python (FastAPI), or Java (Spring Boot).
+   - Create and implement APIs (REST, gRPC, GraphQL) to integrate and expose AI services.
+   - Utilize real-time streaming and messaging platforms (Kafka, MQTT) for AI-driven applications.
+
+2. **AI Integration & Deployment**
+   - Deploy machine learning and deep learning models into production environments.
+   - Optimize models for edge devices using TensorRT or TensorFlow Lite.
+   - Work with cloud AI platforms (AWS SageMaker, GCP Vertex AI) for AI inference.
+   - Develop hybrid edge-cloud pipelines for scalable inference and processing.
+   - Design and maintain MLOps pipelines for model training and monitoring.
+
+3. **System Architecture & Infrastructure**
+   - Architect scalable microservices-based systems and event-driven architectures.
+   - Implement application containerization using Docker and Kubernetes.
+   - Manage CI/CD pipelines for continuous integration and delivery.
+   - Ensure compliance with security standards like IAM and OAuth 2.0.
+
+4. **Edge AI Development**
+   - Deploy AI models on edge devices (NVIDIA Jetson, Coral TPU).
+   - Optimize applications for low-latency and power-efficient inference.
+   - Support OTA (Over-the-Air) updates for edge devices.
+
+### Required Skills:
+#### Hard Skills:
+- **Full Stack Development**: Proficient in React, Angular, Node.js, and Python.
+- **AI/ML Integration**: Experience with deploying AI/ML models and familiarity with frameworks like PyTorch.
+- **API Development**: Strong skills in building scalable APIs using REST, gRPC, or GraphQL.
+- **Database Technologies**: Proficient with MongoDB and Cassandra.
+- **Cloud Platforms**: Knowledge of AWS, GCP, and their respective AI services.
+- **Microservices Architecture**: Experience in designing event-driven architectures.
+- **Containerization & CI/CD**: Hands-on experience with Docker, Kubernetes, and CI/CD practices.
+- **Edge AI Deployment**: Familiarity with AI deployment on NVIDIA Jetson or Coral TPU.
+- **Real-time Systems**: Understanding of data streaming and messaging systems.
+
+#### Soft Skills:
+- **Problem-Solving**: Strong ability to troubleshoot and debug complex systems.
+- **System Design**: Capable of designing efficient and scalable system architectures.
+- **Collaboration**: Ability to work in cross-functional teams.
+
+### Seniority Level:
+- The role appears to be a Mid to Senior level position, given the requirement for strong experience in multiple technologies, as well as system architecture and deployment responsibilities.
+
+### Mandatory vs. Nice-to-Have Qualifications:
+#### Mandatory Qualifications:
+- Strong experience in Full Stack Development (Node.js, React/Angular, Python).
+- Proven experience with AI/ML integration and deployment.
+- Proficiency in building scalable APIs and databases (MongoDB, Cassandra).
+- Familiarity with Docker, Kubernetes, and CI/CD pipelines.
+- Bachelor's degree in Computer Science, Engineering, or a related field.
+
+#### Nice-to-Have Qualifications:
+- Experience with Java (Spring Boot) for backend development.
+- Familiarity with TensorRT or TensorFlow Lite for model optimization.
+- Knowledge of event-driven architecture and real-time data processing.
+- Experience with cloud services beyond the basics (advanced AWS/GCP services).
+
+### Suggested Interview Topics:
+1. **Technical Proficiency:**
+   - Detailed questions on Full Stack development including recent projects using React, Node.js, and Python/FastAPI.
+   - Scenario-based questions involving API design and implementation (REST vs. GraphQL).
+
+2. **AI/ML Integration:**
+   - Discussion about experiences deploying ML models, including challenges faced and solutions implemented.
+   - Questions regarding specific AI frameworks (e.g., PyTorch) and their usage in projects.
+
+3. **System Architecture:**
+   - Questions around designing microservices and handling event-driven architectures.
+   - Discussion on containerization techniques and CI/CD practices.
+
+4. **Edge AI Development:**
+   - Insight into experiences deploying on edge devices and optimizing those applications.
+   - Questions on OTA updates and real-time data processing.
+
+5. **Problem Solving:**
+   - Presenting a system or architecture design problem for the candidate to solve during the interview.
+
+6. **Project Management:**
+   - Discussing experiences working in teams, leadership roles, and collaboration in projects.
+
+This structured approach should help in understanding and assessing candidates effectively for the role.

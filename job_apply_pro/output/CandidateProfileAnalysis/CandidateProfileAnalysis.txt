@@ -1,0 +1,87 @@
+### Candidate Profile: Virender Kumar
+
+**Position:** Senior Full Stack Engineer  
+**Experience:** 7.5 Years  
+**Location:** Noida, Uttar Pradesh, India  
+**Contact:** +91 7428355297 | virenderfullstack@gmail.com | [LinkedIn](https://linkedin.com/in/virender-kumar555470150)
+
+---
+
+#### **Summary**
+Dynamic Senior Full Stack Engineer with over 7.5 years of experience in designing and developing scalable, cloud-native applications using the MERN stack and microservices architecture. Proven expertise in fintech, particularly in managing large-scale loan processing systems. Strong in performance optimization, database management, and secure authentication frameworks. Committed to achieving resilient and maintainable architectures that drive operational efficiency.
+
+---
+
+#### **Skills Overview**
+- **Frontend Development:**
+  - **Technologies:** Next.js, React.js, Redux, Angular, Tailwind CSS, Bootstrap, HTML5, CSS3
+  - **Years of Experience:** 5.5 years (React/Next.js: 4 years)
+
+- **Backend Development:**
+  - **Technologies:** Node.js, Express.js, REST & GraphQL APIs, Microservices Architecture, Strapi (version upgrade)
+  - **Years of Experience:** 7.5 years
+
+- **Database Management:**
+  - **Technologies:** MongoDB, PostgreSQL, MySQL (RDBMS)
+  - **Years of Experience:** 6 years
+
+- **Deployment & DevOps:**
+  - **Technologies:** AWS, Vercel, Git (GitHub/GitLab), Docker, CI/CD Pipelines
+  - **Years of Experience:** 5 years
+
+- **Security Practices:**
+  - Implemented JWT, OAuth2, advanced HTTP security measures, and bot mitigation.
+
+---
+
+#### **Work Experience**
+1. **Impressico Business Solutions Private Limited**  
+   *Full Stack Engineer | 2024 – Present*  
+   - Optimized CI/CD pipeline, improved deployment reliability by 90%.
+   - Enhanced application performance, reducing backend API calls by 80%.
+   - Upgraded Strapi CMS, achieving a 30% increase in backend response time.
+   - Developed data synchronization services and strengthened platform security.
+
+2. **Biz2Credit Private Limited**  
+   *Full Stack Engineer | 2021 – 2024*  
+   - Integrated secure eSign and digital loan processing modules, reducing manual verifications.
+   - Architected digital workflow for loan approvals, improving turnaround times significantly.
+   - Streamlined production with a 75% reduction in defects through systematic refactoring.
+
+3. **Hestabit Private Limited**  
+   *Senior Software Developer (Laravel) | 2020 – 2021*  
+   
+4. **ProProfs**  
+   *Software Developer (PHP) | 2021 – 2024*  
+
+---
+
+#### **Projects Highlights**
+- **Impressico Projects:**
+  - **Legal Technology Hub:** Next.js, TypeScript, Node.js, PostgreSQL, AWS
+  - **Gunner Roofing Platform:** Next.js, TypeScript, MongoDB, Tailwind  
+ 
+- **Biz2Credit Projects:**
+  - **Loan Origination System:** React, Node.js, TypeScript, MongoDB
+  - **Tata Capital SME Loan Platform:** Angular, React, Node.js, AWS Lambda
+
+---
+
+#### **Strengths to Highlight**
+- Proven ability to architect and build high-performance, secure applications in the fintech sector.
+- Strong knowledge of frontend and backend integration, with a focus on user experience.
+- Experience in driving cost-effective development processes and operational efficiencies.
+- Ability to lead projects from concept through implementation, particularly in cloud environments.
+- Adaptability in migrating technologies and systems to newer versions for improved performance.
+- Committed to adherence to best practices in coding, security, and CI/CD processes.
+
+---
+
+#### **Gaps & Areas for Improvement**
+- Limited experience in other frameworks outside the MERN stack might restrict versatility; consider learning additional backend technologies like Python/Django or Ruby on Rails.
+- Continuous professional development in emerging technologies and frameworks could enhance adaptability and broaden future project scopes.
+- Enhancing knowledge in mobile app development or expanding cloud provider expertise beyond AWS may offer new opportunities.
+
+---
+
+This structured profile provides a comprehensive overview of Virender Kumar's skills, experience, and achievements while highlighting strengths and areas for improvement.
